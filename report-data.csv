@@ -1,0 +1,17 @@
+order,region,item,qty,price
+A100,South,juice,4,53
+A101,West,idli,6,17
+A102,North,tea,7,88
+A103,West,lassi,4,70
+A104,South,tea,1,88
+A105,West,idli,2,17
+A106,East,tea,6,88
+A107,East,juice,2,53
+A108,West,dosa,9,31
+A109,North,idli,2,17
+A110,North,lassi,2,70
+A111,North,idli,5,17
+A112,North,juice,3,53
+A113,West,juice,9,53
+A114,West,dosa,9,31
+A115,North,lassi,3,70
